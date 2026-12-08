@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TechLoom | From the Weaving Loom to the Computer</title>
+<meta name="description" content="TechLoom traces the story of computing from punched-card looms to the web, and shows how text becomes binary.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;900&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<!-- Paste your Google tag / AdSense script here -->
+<style>
+:root{--indigo:#23205c;--madder:#b8324f;--saffron:#f2a93b;--linen:#fbf8ff;--ink:#201c33}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Karla,Arial,sans-serif;background:var(--linen);color:var(--ink);line-height:1.7;font-size:1.1rem}
+h1,h2,h3,.logo{font-family:Fraunces,Georgia,serif;line-height:1.15}
+.w{max-width:1000px;margin:auto;padding:0 22px}
+header{background-color:var(--indigo);background-image:repeating-linear-gradient(90deg,transparent 0 22px,rgba(255,255,255,.07) 22px 24px),repeating-linear-gradient(0deg,transparent 0 22px,rgba(255,255,255,.07) 22px 24px);color:#fff;padding:22px 0 80px}
+nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:70px}
+.logo{font-size:1.6rem;font-weight:900}
+nav a{color:#fff;margin-right:18px}
+h1{font-size:clamp(2.5rem,7vw,5rem);font-weight:900;max-width:12em;margin-bottom:20px}
+header p{max-width:34em}
+.stripe{height:14px;background:repeating-linear-gradient(90deg,var(--madder) 0 40px,var(--saffron) 40px 80px)}
+section{padding:64px 0}
+h2{font-size:clamp(1.8rem,4vw,2.8rem);margin-bottom:24px;color:var(--indigo)}
+.time{position:relative}
+.time::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:4px;background:var(--madder)}
+.e{width:50%;padding:0 36px 34px 0;position:relative;text-align:right}
+.e:nth-child(even){margin-left:50%;padding:0 0 34px 36px;text-align:left}
+.e::after{content:"";position:absolute;top:6px;right:-9px;width:18px;height:18px;background:var(--saffron);transform:rotate(45deg)}
+.e:nth-child(even)::after{right:auto;left:-7px}
+.e h3{font-size:1.5rem;color:var(--madder)}
+.tool{background:var(--indigo);color:#fff}
+.tool h2{color:#fff}
+input{font:700 1.4rem Karla,sans-serif;padding:12px 16px;width:100%;max-width:340px;border:3px solid var(--saffron);border-radius:6px}
+#card{margin-top:24px;background:#f3dfae;color:var(--ink);border-radius:10px;padding:20px;overflow-x:auto;min-height:80px}
+.row{display:flex;align-items:center;gap:10px;margin:6px 0}
+.row b{width:22px}
+.h{width:18px;height:26px;border-radius:3px;border:2px solid #a8863f;flex:none}
+.h.on{background:var(--indigo);border-color:var(--indigo)}
+.cols{columns:2 300px;column-gap:40px}
+.cols div{break-inside:avoid;margin-bottom:22px}
+.disc{border:3px dashed var(--madder);border-radius:10px;padding:28px}
+.ad{text-align:center;margin:22px auto;padding:0 16px}
+footer{background:var(--ink);color:#fff;padding:36px 0}
+footer a{color:var(--saffron);margin-right:20px}
+@media(max-width:700px){.time::before{left:7px}.e,.e:nth-child(even){width:100%;margin:0;padding:0 0 30px 36px;text-align:left}.e::after,.e:nth-child(even)::after{left:0;right:auto}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="w">
+  <nav><div class="logo">▦ TechLoom</div><div><a href="#story">Story</a><a href="#binary">Punch card</a><a href="#ideas">Big ideas</a></div></nav>
+  <h1>Before computers ran code, looms read cards.</h1>
+  <p>Holes in a card once told a loom which threads to lift. Follow that thread from patterned cloth to the devices we use today.</p>
+</div>
+</header>
+<div class="stripe"></div>
+
+<div class="ad"><!-- Ad slot 1: paste ad code here --></div>
+
+<section id="story">
+<div class="w">
+  <h2>The thread through time</h2>
+  <div class="time">
+    <div class="e"><h3>1804</h3><p>Joseph-Marie Jacquard's loom uses chains of punched cards to weave complex patterns.</p></div>
+    <div class="e"><h3>1830s</h3><p>Charles Babbage designs the Analytical Engine, planning to feed it with punched cards. It was never completed.</p></div>
+    <div class="e"><h3>1843</h3><p>Ada Lovelace publishes notes on the engine, including a method for calculating Bernoulli numbers.</p></div>
+    <div class="e"><h3>1890</h3><p>Herman Hollerith's punched-card machines help process the United States census.</p></div>
+    <div class="e"><h3>1945</h3><p>ENIAC, a large electronic general-purpose computer, is completed in the United States.</p></div>
+    <div class="e"><h3>1947</h3><p>The transistor is invented at Bell Labs, opening the way to smaller electronics.</p></div>
+    <div class="e"><h3>1971</h3><p>Intel releases the 4004, a commercial processor on a single chip.</p></div>
+    <div class="e"><h3>1989</h3><p>Tim Berners-Lee proposes the system that becomes the World Wide Web.</p></div>
+  </div>
+</div>
+</section>
+
+<div class="ad"><!-- Ad slot 2: paste ad code here --></div>
+
+<section class="tool" id="binary">
+<div class="w">
+  <h2>Punch your own card</h2>
+  <p>Computers store text as numbers written in 0s and 1s. Type a short word: each row is one letter in 8 bits, and a filled hole means 1.</p>
+  <p style="margin:18px 0"><input id="t" maxlength="10" value="LOOM" aria-label="Type a word"></p>
+  <div id="card" aria-live="polite"></div>
+</div>
+</section>
+
+<section id="ideas">
+<div class="w">
+  <h2>Big ideas that carried over</h2>
+  <div class="cols">
+    <div><h3>Instructions can be stored</h3><p>A card chain held a pattern that could be used again. A program holds steps that can be run again.</p></div>
+    <div><h3>Two states are enough</h3><p>Hole or no hole, on or off. Combined in long rows, two states can describe text, pictures and sound.</p></div>
+    <div><h3>Change the input, change the result</h3><p>New cards made a new design without building a new loom. New software gives one device a new job.</p></div>
+    <div><h3>Layers hide detail</h3><p>You tap an icon without thinking about circuits. Each layer of technology builds on the one below.</p></div>
+  </div>
+</div>
+</section>
+
+<div class="ad"><!-- Ad slot 3: paste ad code here --></div>
+
+<section>
+<div class="w disc">
+  <h2>Disclaimer</h2>
+  <p>TechLoom is for general education only. Historical events are summarised and simplified, so consult reliable references for research or study. The punch card tool is a learning demonstration, not a historical card format. Names belong to their respective owners, with no affiliation or endorsement implied. This page may show third-party ads, including ads from Google, which may use cookies. See our <a href="privacy.html">Privacy Policy</a>.</p>
+</div>
+</section>
+
+<footer>
+<div class="w">
+  <p><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a></p>
+  <p>© 2026 TechLoom. All rights reserved.</p>
+</div>
+</footer>
+
+<script>
+var t=document.getElementById('t'),c=document.getElementById('card');
+function draw(){
+  c.textContent='';
+  t.value.toUpperCase().replace(/[^A-Z0-9]/g,'').split('').forEach(function(l){
+    var r=document.createElement('div');r.className='row';
+    var n=document.createElement('b');n.textContent=l;r.appendChild(n);
+    l.charCodeAt(0).toString(2).padStart(8,'0').split('').forEach(function(bit){
+      var h=document.createElement('span');h.className=bit==='1'?'h on':'h';h.title=bit;r.appendChild(h);
+    });
+    c.appendChild(r);
+  });
+}
+t.oninput=draw;draw();
+</script>
+</body>
+</html>
